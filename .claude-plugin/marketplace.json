@@ -1,0 +1,23 @@
+{
+  "name": "thinkmorestupidless-marketplace",
+  "owner": {
+    "name": "Trevor Burton-McCreadie",
+    "email": "trevor@thinkmorestupidless.com"
+  },
+  "plugins": [
+    {
+      "name": "ghost",
+      "source": "./plugins/ghost",
+      "description": "Ghost blogging platform tools: local dev, deployment, content management, newsletters, memberships, theme development, routing, webhooks, headless mode, and migration.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Trevor Burton-McCreadie",
+        "email": "trevor@thinkmorestupidless.com"
+      },
+      "homepage": "https://github.com/thinkmorestupidless/claude-marketplace",
+      "repository": "https://github.com/thinkmorestupidless/claude-marketplace",
+      "license": "Apache-2.0",
+      "keywords": ["ghost", "blogging", "cms", "content", "publishing"]
+    }
+  ]
+}

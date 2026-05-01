@@ -1,0 +1,14 @@
+{
+  "name": "ghost",
+  "version": "1.0.0",
+  "description": "Ghost blogging platform tools: local dev, deployment, content management, newsletters, memberships, theme development, routing, webhooks, headless mode, and migration.",
+  "author": {
+    "name": "Trevor Burton-McCreadie",
+    "email": "trevor@thinkmorestupidless.com",
+    "url": "https://github.com/thinkmorestupidless"
+  },
+  "homepage": "https://github.com/thinkmorestupidless/claude-marketplace",
+  "repository": "https://github.com/thinkmorestupidless/claude-marketplace",
+  "license": "Apache-2.0",
+  "keywords": ["ghost", "blogging", "cms", "content", "publishing", "newsletters", "themes", "handlebars", "membership", "headless"]
+}
